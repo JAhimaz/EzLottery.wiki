@@ -1,8 +1,7 @@
-The following aliases can be used instead of `/ezlinks` for faster typing or easier to access.
+The following aliases can be used instead of `/lottery` for faster typing or easier to access.
 
 | Aliases |
 |-------------|
-|`/lottery`|
 |`/lm`|
 |`/pot`|
 |`/lot`|
@@ -18,4 +17,12 @@ Below is a quick run through on the commands and permissions.
 | `/lottery cancel` | lottery.cancel | OP | Manually ends the lottery (Use with caution). |
 | `/lottery debug` | lottery.debug | OP | Shows the admin current tickets and info on lottery. |
 
-Do note I have no plans on adding a reload command to this plugin as it may break future releases.
+**PlaceholderAPI Support:**
+
+| Placeholder | Description | 
+| ------------- | ------------- | 
+| `%lottery_latest_lotterynumber%` | Returns the latest lottery Number |
+| `%lottery_latest_winner%` | Returns the latest Winner |
+| `%lottery_latest_prizepool%` | Returns the latest Prizepool in $ |
+| `%lottery_latest_totaltickets%` | Returns the total numbre of tickets |
+| `%lottery_latest_participant_count%` | Returns the participant Count |
