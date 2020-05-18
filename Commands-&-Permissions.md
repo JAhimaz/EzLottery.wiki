@@ -13,6 +13,8 @@ Below is a quick run through on the commands and permissions.
 | `/lottery` | - | Everyone | Displays info and basic tutorial of the lottery plugin. |
 | `/lottery join` | - | Everyone | Opens the GUI for the player to buy tickets into the lottery. |
 | `/lottery time` | - | Everyone | Shows the remaining time for the current lottery/next lottery. | 
+| `/lottery tickets` | - | Everyone | Shows your tickets as well as the ticket numbers. |
+| `/lottery add <amount>` | lottery.pool | OP | Manually add money to the lottery. |  
 | `/lottery start` | lottery.start | OP | Manually starts the lottery (Use with caution). |
 | `/lottery cancel` | lottery.cancel | OP | Manually ends the lottery (Use with caution). |
 | `/lottery debug` | lottery.debug | OP | Shows the admin current tickets and info on lottery. |
