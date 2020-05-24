@@ -28,3 +28,5 @@ Below is a quick run through on the commands and permissions.
 | `%lottery_latest_prizepool%` | Returns the latest Prizepool in $ |
 | `%lottery_latest_totaltickets%` | Returns the total numbre of tickets |
 | `%lottery_latest_participant_count%` | Returns the participant Count |
+| `%lottery_latest_lottery_time%` | Returns the time of the lottery |
+
